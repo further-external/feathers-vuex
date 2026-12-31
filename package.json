@@ -171,7 +171,7 @@
     "istanbul": "^1.1.0-alpha.1",
     "jsdom": "^16.2.2",
     "jsdom-global": "^3.0.2",
-    "mocha": "^7.1.2",
+    "mocha": "^12.0.3",
     "omit-deep-lodash": "^1.1.4",
     "prettier": "^2.0.5",
     "shx": "^0.3.2",
